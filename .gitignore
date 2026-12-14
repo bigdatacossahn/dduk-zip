@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+
+# Local packaging & scratch outputs
+/dist/
+/shots/
+
+# macOS metadata
+.DS_Store
+._*
+
+# Local development notes
+/MECHANICS.md
+/mechanics.json
